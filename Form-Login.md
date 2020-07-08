@@ -1,4 +1,4 @@
-     Tugas kali ini akan membuat _Form Login_ beserta validasinya dengan menggunakan _Codeigniter 4_ dan _Bootstrap 4_. Untuk instalisasi _CI 4_ hanya perlu men_download_nya di _Google_ dan pilih _V4_, setelah itu _download_-lah template _Bootstrap_ di _Google_ juga. Setelah selesai berikut Langkah – langkahnya :
+     Tugas kali ini akan membuat Form Login beserta validasinya dengan menggunakan Codeigniter 4 dan Bootstrap 4. Untuk instalisasi CI 4 hanya perlu mendownloadnya di Google dan pilih V4, setelah itu download-lah template Bootstrap di Google juga. Setelah selesai berikut Langkah – langkahnya :
 
 1. _Download_-lah _Codeingniter V4_ di _Google_ dan _download_-lah template _Bootstrap_ di _Google_ juga kemudian ekstrak-lah dan akan tampak seperti 
    pada gambar dibawah ini.
@@ -68,69 +68,69 @@
 22. Kemudian ketiklah _localhost/login/public_ di _Google_ dan akan muncul tampilan _Form Login_ seperti pada gambar dibawah ini.
     ![22](https://user-images.githubusercontent.com/62320002/86558374-5b345a00-bf83-11ea-8388-6b0b77d0b0f1.PNG)
 
-23. Berikut merupakan code yang ada pada file _user.php_ yang dibagian title diisi dengan $title;.
+23. Berikut merupakan code yang ada pada file _user.php_ yang dibagian _title_ diisi dengan _$title;_.
     ![23](https://user-images.githubusercontent.com/62320002/86558376-5e2f4a80-bf83-11ea-96bf-7f268e947776.PNG)
 
-24. Berikut merupakan code yang ada pada file header.php.
+24. Berikut merupakan code yang ada pada file _header.php_.
     ![24](https://user-images.githubusercontent.com/62320002/86558379-612a3b00-bf83-11ea-8799-95749655fbc2.PNG)
 
-25. Berikut merupakan code yang ada pada file footer.php.
+25. Berikut merupakan code yang ada pada file _footer.php_.
     ![25](https://user-images.githubusercontent.com/62320002/86558387-638c9500-bf83-11ea-9d12-e051f9bee4ba.PNG)
 
-26. Tampilan Form Login sebelum gambar logo ditambahkan pada code.
+26. Tampilan _Form Login_ sebelum gambar logo ditambahkan pada code.
     ![26](https://user-images.githubusercontent.com/62320002/86558484-a2bae600-bf83-11ea-9295-c8a20fefbe75.PNG)
 
-27. Tampilan Form Login akan tampak seperti pada gambar dibawah ini, lalu akan dilakukan penghapusan login via social media, maka tampilan code-nya akan 
-    tampak pada penjelasan setelah ini.
+27. Tampilan _Form Login_ akan tampak seperti pada gambar dibawah ini, lalu akan dilakukan penghapusan login via _social media_, maka tampilan code-nya 
+    akan tampak pada penjelasan setelah ini.
     ![27](https://user-images.githubusercontent.com/62320002/86558489-a64e6d00-bf83-11ea-891e-ced3f92c2087.PNG)
 
-28. Berikut merupakan code yang ada pada file login.php.
+28. Berikut merupakan code yang ada pada file _login.php_.
     ![28](https://user-images.githubusercontent.com/62320002/86558491-a9495d80-bf83-11ea-887e-28f186ced09e.PNG)
 
-29. Kemudian tampilan Form Login akan tampak seperti pada gambar dibawah ini.
+29. Kemudian tampilan _Form Login_ akan tampak seperti pada gambar dibawah ini.
     ![29](https://user-images.githubusercontent.com/62320002/86558492-ac444e00-bf83-11ea-944e-49a7f2141e2e.PNG)
 
-30. Berikut merupakan code yang ada pada file user.php yang mana menambahkan fungsi Register.
+30. Berikut merupakan code yang ada pada file _user.php_ yang mana menambahkan fungsi _Register_.
     ![30](https://user-images.githubusercontent.com/62320002/86558495-af3f3e80-bf83-11ea-8564-a26c5fac3575.PNG)
 
-31. Lalu akan terlihat tampilan Register seperti pada gambar dibawah ini jika user mengetik localhost/login/public/user/register, atau jika user mengklik 
-    Create Account yang ada dibagian bawah Form Login.
+31. Lalu akan terlihat tampilan _Register_ seperti pada gambar dibawah ini jika user mengetik _localhost/login/public/user/register_, atau jika user 
+    mengklik _Create Account_ yang ada dibagian bawah _Form Login_.
     ![33](https://user-images.githubusercontent.com/62320002/86558775-7d7aa780-bf84-11ea-8629-aa66b6f6d0b5.PNG)
 
-32. Berikut merupakan code yang ada pada file user.php.
+32. Berikut merupakan code yang ada pada file _user.php_.
     ![34](https://user-images.githubusercontent.com/62320002/86558784-82d7f200-bf84-11ea-8f5c-708a870c405c.PNG)
 
-33. Berikut merupakan code yang ada pada file user.php
+33. Berikut merupakan code yang ada pada file _user.php_.
     ![35](https://user-images.githubusercontent.com/62320002/86558788-853a4c00-bf84-11ea-913a-f5db8fcf5a67.PNG)
 
-34. Kemudian akan muncul tampilan halaman Register, lalu isilah data sesuai dengan keinginan user dan klik Register jika sudah mengisi semua kolom.
+34. Kemudian akan muncul tampilan halaman _Register_, lalu isilah data sesuai dengan keinginan user dan klik _Register_ jika sudah mengisi semua kolom.
     ![36](https://user-images.githubusercontent.com/62320002/86558791-88353c80-bf84-11ea-9e06-031c21d6632f.PNG)
 
-35. Berikut adalah hasil yang akan muncul pada tabel database jika user sudah melakukan Create Account, sehingga user selanjutnya bisa login dengan 
-    memasukkan Email dan Password sesuai dengan yang diinputkan ketika melakukan Register tadi.
+35. Berikut adalah hasil yang akan muncul pada tabel database jika user sudah melakukan _Create Account_, sehingga user selanjutnya bisa login dengan 
+    memasukkan _Email_ dan _Password_ sesuai dengan yang diinputkan ketika melakukan _Register_ tadi.
     ![37](https://user-images.githubusercontent.com/62320002/86558795-89666980-bf84-11ea-8b9f-651c70208988.PNG)
 
-36. Ini merupakan code pada file menu1.css yang merupakan file css dari halaman index.html.
+36. Ini merupakan code pada file_ menu1.css_ yang merupakan file css dari halaman _index.html_.
     ![38](https://user-images.githubusercontent.com/62320002/86558798-8b302d00-bf84-11ea-8d4b-35185a23feb4.PNG)
 
-37. Berikut code yang ada pada file index.html yang mana halaman ini akan muncul jika ketika login memasukkan Email dan Password yang benar.
+37. Berikut code yang ada pada file _index.html_ yang mana halaman ini akan muncul jika ketika login memasukkan _Email_ dan _Password _yang benar.
     ![39](https://user-images.githubusercontent.com/62320002/86558802-8ec3b400-bf84-11ea-8326-60278929e46e.PNG)
 
-38. Berikut ini adalah tampilan untuk Login.
+38. Berikut ini adalah tampilan untuk _Form Login_.
     ![login](https://user-images.githubusercontent.com/62320002/86558815-984d1c00-bf84-11ea-995b-2fd3f44fcc79.PNG)
 
-39. Berikut ini adalah tampilan untuk Create Account atau Register yang mana berfungsi untuk membuat sebuah akun agar user bisa login.
+39. Berikut ini adalah tampilan untuk _Create Account_ atau _Register_ yang mana berfungsi untuk membuat sebuah akun agar user bisa login.
     ![register](https://user-images.githubusercontent.com/62320002/86558821-9aaf7600-bf84-11ea-8c9f-a305424b171b.PNG)
 
-40. Jika saat login memasukkan Password yang salah, maka akan muncul tampilan seperti pada gambar dibawah ini.
+40. Jika saat login memasukkan _Password_ yang salah, maka akan muncul tampilan seperti pada gambar dibawah ini.
     ![paswordsalah](https://user-images.githubusercontent.com/62320002/86933389-b1142800-c164-11ea-9c44-90f0eeba785a.PNG)
 
-41. Jika saat login memasukkan Email yang salah, maka akan muncul tampilan seperti pada gambar dibawah ini.
+41. Jika saat login memasukkan _Email_ yang salah, maka akan muncul tampilan seperti pada gambar dibawah ini.
     ![email salah](https://user-images.githubusercontent.com/62320002/86933451-bc675380-c164-11ea-8a88-338d4a0b9ade.PNG)
 
-42. Jika saat login memasukkan Email dan Password yang salah, maka akan muncul tampilan seperti pada gambar dibawah ini.
+42. Jika saat login memasukkan _Email_ dan _Password_ yang salah, maka akan muncul tampilan seperti pada gambar dibawah ini.
     ![salahsemua](https://user-images.githubusercontent.com/62320002/86933430-b8d3cc80-c164-11ea-8a62-d3a4ab946a89.PNG)
 
-43. Jika Email dan Password yang dimasukkan benar dan sesuai dengan yang diinputkan saat Create Account, maka akan tampil halaman seperti pada gambar 
-    dibawah ini.
+43. Jika _Email_ dan _Password_ yang dimasukkan benar dan sesuai dengan yang diinputkan saat _Create Account_, maka akan tampil halaman seperti pada 
+    gambar dibawah ini.
     ![indext](https://user-images.githubusercontent.com/62320002/86558837-a438de00-bf84-11ea-9535-cc1ea92be919.PNG)
